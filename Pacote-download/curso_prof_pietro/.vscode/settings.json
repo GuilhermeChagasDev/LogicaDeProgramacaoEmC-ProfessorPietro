@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "EX4.C": "cpp",
+        "string": "c"
+    },
+    "C_Cpp.errorSquiggles": "enabledIfIncludesResolve"
+}
