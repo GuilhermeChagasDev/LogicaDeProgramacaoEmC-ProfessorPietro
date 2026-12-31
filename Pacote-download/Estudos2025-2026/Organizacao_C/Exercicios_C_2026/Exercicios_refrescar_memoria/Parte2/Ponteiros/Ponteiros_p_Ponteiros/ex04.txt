@@ -1,0 +1,40 @@
+Exercício 4 — Conceitual
+
+Não precisa programar.
+
+Considere:
+
+int n = 10;
+int *p = &n;
+int **pp = &p;
+
+Explique com suas palavras o que representa cada expressão:
+
+n = valor da variavel n
+&n = endereco da variavel n
+p = endereco armazenado em p
+*p = valor armazenado em p
+&p = endereco de p
+pp = endereco armazenado no ponteiro para ponteiro
+*pp = valor armazenado no ponteiro do ponteiro para ponteiro
+**pp = valor armazenado no ponteiro para ponteiro
+&pp = endereco do ponteiro para ponteiro
+
+Depois responda:
+
+Quais expressões representam o mesmo endereço?
+&n
+p
+Quais expressões representam o mesmo valor?
+n
+*p
+**pp
+Por que pp precisa ser do tipo int **?
+pq é um ponteiro que esta apontando para outro ponteiro, sendo assim de nivel 2
+Se **pp for alterado, qual variável acaba sendo modificada?
+*p e n
+Se *pp for alterado para outro endereço válido, o que acontece com p?
+recebera esse novo endereco ja que *pp esta acessando o valor de p
+
+
+FALTARAM ALGUMAS CORRECOES...

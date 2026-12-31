@@ -1,0 +1,36 @@
+Exercício 6 — Entendimento de malloc
+
+Sem programar, considere que no seu computador:
+
+sizeof(int) = 4 bytes
+
+Responda:
+
+Quantos bytes são solicitados por uma alocação para 1 int?
+a depender computador utilizado, muito provavel que sejam 4 bytes, mas
+pode acontecer algum caso diferente em outro computador.
+
+Quantos bytes para 5 int?
+aqui é so voce fazer 5 * sizeof(int) que daria 5 * 4(que é quantidade "padrao
+para um int") = 20.
+
+Quantos bytes para 20 int?
+Assim como no exercicio anterior 20 * 4 = 80.
+
+O que o malloc retorna quando consegue realizar a alocação?
+Ele retorna um endereço para o início do bloco de memória que foi reservado.
+
+Qual é o tipo do retorno de malloc?
+void* .
+
+O que ele retorna se não conseguir reservar a memória?
+Retorna NULL.
+
+Por que precisamos usar free?
+Pq nós precisamos evitar que as memoria fiquem "presas" em programas que
+nao serao mais utilizados, assim, usando o free eu faço a liberacao dessa
+memoria para que ela seja utilizada posteriormente por outro programa ou
+outro processo.
+
+Depois de executar free(p), é correto continuar acessando a memória através de p?
+não acessar mais aquela memória através de p.

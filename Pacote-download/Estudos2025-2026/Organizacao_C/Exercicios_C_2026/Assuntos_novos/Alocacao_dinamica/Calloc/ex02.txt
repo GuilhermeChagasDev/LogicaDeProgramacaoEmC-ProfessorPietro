@@ -1,0 +1,24 @@
+Exercício 2 — malloc x calloc conceitual
+
+Sem programar, responda:
+
+Qual a diferença entre:
+malloc(10 * sizeof(int))
+
+e
+
+calloc(10, sizeof(int))
+
+malloc esta apenas alocando a memoria, ja calloc alem de esta alocando
+a memoria, tambem esta transformando todos os bits da memoria alocada em 0.
+
+Quantos bytes os dois tentam reservar se sizeof(int) == 4?
+ambos tentam reservar o mesmo valor que seria 10 * 4 = 40 bytes
+
+Se você pretende preencher imediatamente todas as 10 posições com valores digitados pelo usuário, existe necessidade de usar calloc?
+Nao, calloc é útil quando você quer que a região de memória já comece
+zerada. Se você vai sobrescrever imediatamente todas as posições com 
+outros valores, esse zeramento inicial é desnecessário.
+
+Se você quer criar 100 contadores que devem começar todos em zero, qual dos dois seria mais conveniente?
+Ai entra o caso para usar calloc, ja que todos eles terao que começar em 0.

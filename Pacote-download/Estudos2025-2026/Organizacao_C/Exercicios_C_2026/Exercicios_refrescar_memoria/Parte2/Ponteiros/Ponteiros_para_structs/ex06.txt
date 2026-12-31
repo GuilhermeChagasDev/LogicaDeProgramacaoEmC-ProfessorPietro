@@ -1,0 +1,37 @@
+Exercício 6 — Fechamento conceitual
+
+Sem programar, considere:
+
+Pessoa pessoa;
+Pessoa *p = &pessoa;
+
+Responda:
+
+Qual é o tipo de pessoa?
+pessoa é do tipo Pessoa.
+
+Qual é o tipo de p?
+p é do tipo Pessoa *.
+
+O que &pessoa representa?
+&pessoa representa o endereco da variavel pessoa.
+
+O que p representa?
+p representa o endereco para onde p esta apontando.
+
+O que *p representa?
+*p representa a própria estrutura Pessoa que está no endereço armazenado
+em p.
+
+O que p->idade representa?
+p->idade acessa o campo idade da Pessoa para a qual p aponta.
+
+O que (*p).idade representa?
+Isso é equivalente a questao anterior, mesma resposta.
+
+pessoa.idade e p->idade acessam o mesmo campo? Por quê?
+Sim.
+
+Se p apontar para outra Pessoa, o que acontece com pessoa?
+pessoa continua existindo normalmente com seus dados. Apenas p deixou
+de apontar para ela.

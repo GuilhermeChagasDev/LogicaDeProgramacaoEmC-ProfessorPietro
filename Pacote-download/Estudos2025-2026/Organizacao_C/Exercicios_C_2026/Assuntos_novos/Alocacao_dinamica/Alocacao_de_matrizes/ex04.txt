@@ -1,0 +1,23 @@
+Sem programar, considere uma matriz dinâmica criada com 5 linhas.
+
+Responda:
+
+Se cada linha foi alocada separadamente, é suficiente executar apenas free(mat)?
+Não. Como cada linha foi alocada separadamente, é necessário liberar
+cada p[i] antes de liberar p.
+
+O que precisa ser liberado primeiro: as linhas ou o ponteiro principal da matriz?
+as linhas com free(p[i]) e após isso que utilizamos o free(p).
+
+Quantas chamadas de free seriam necessárias para liberar completamente uma matriz com 5 linhas criada dessa maneira?
+5 chamadas de free(p[i]) para linhas e mais 1 free(p) para a matriz completa,
+ou seja, um total de 6.
+
+O que aconteceria se você liberasse o ponteiro principal primeiro e depois tentasse acessar os ponteiros das linhas para liberá-los?
+O codigo daria erro.
+
+Se a alocação de uma das linhas falhar no meio da criação da matriz, o que deve acontecer com as linhas que já haviam sido alocadas anteriormente?
+As linhas que foram alocadas com sucesso antes da falha devem ser
+liberadas. Depois, o bloco principal p também deve ser liberado.
+
+A questão 5 é a mais importante conceitualmente. Tente raciocinar antes de pedir a resposta.

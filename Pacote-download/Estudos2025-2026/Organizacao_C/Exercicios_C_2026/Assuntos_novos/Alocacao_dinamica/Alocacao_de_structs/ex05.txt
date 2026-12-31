@@ -1,0 +1,53 @@
+Exercício 5 — Fechamento conceitual
+
+Sem programar, considere que p é um Pessoa * e recebeu memória suficiente para uma Pessoa.
+
+Responda:
+
+1. O que p representa?
+p é uma variável do tipo Pessoa * que armazena o endereço da Pessoa
+alocada dinamicamente.
+
+2. O que *p representa?
+*p representa a struct Pessoa inteira armazenada no endereço para o
+qual p aponta. Não é um campo específico.
+
+3. O que p->idade representa?
+p->idade representa o campo idade da struct Pessoa que p esta apontando.
+
+4. Por que usamos -> e não . nesse caso?
+usamos -> porque o que temos à esquerda é um ponteiro para struct. Se
+tivéssemos a struct diretamente, usaríamos ..
+
+5. O que acontece com a struct depois de free(p)?
+O bloco de memória onde estava a Pessoa é liberado e não pode mais ser
+acessado. A struct não fica mais disponível para o programa.
+
+6. Após free(p), p automaticamente vira NULL?
+Não. free(p) libera a memória para a qual p aponta, mas não altera
+automaticamente o valor armazenado na variável p. Depois do free, p 
+continua contendo aquele endereço antigo, mas esse endereço não é mais 
+válido para acesso. Nesse estado, chamamos p de ponteiro pendente 
+(dangling pointer).
+
+7. Por que devemos verificar se malloc retornou NULL antes de usar p->campo?
+Porque malloc pode falhar em conseguir memória. Quando isso acontece,
+ele retorna NULL.
+
+8. Qual é a diferença entre:
+   Pessoa pessoa;
+   e
+   Pessoa *p = malloc(...);
+
+Pessoa pessoa; cria uma variável do tipo Pessoa diretamente.
+Já Pessoa *p = malloc(sizeof(Pessoa)); cria dinamicamente espaço para 
+uma Pessoa, e p armazena o endereço dessa struct. No primeiro caso 
+usamos . para acessar os campos; no segundo usamos -> e depois 
+precisamos liberar a memória com free(p).
+
+9. Se fizermos malloc para um vetor de 10 Pessoa, são criados 10 blocos
+separados ou um único bloco?
+um bloco unico com 10 indices.
+
+10. Cada campo da struct precisa de um free separado?
+não.

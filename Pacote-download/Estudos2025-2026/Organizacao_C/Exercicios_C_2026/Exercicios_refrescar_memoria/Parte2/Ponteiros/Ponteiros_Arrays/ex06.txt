@@ -1,0 +1,24 @@
+Considere um vetor de 5 inteiros e responda, com suas próprias palavras:
+
+O que o nome do vetor representa quando é usado em uma expressão envolvendo ponteiros?
+reprensenta o primeiro indice do vetor, por exemplo se eu passar p = vet, o ponteiro acessa o primeiro indice do vetor.
+
+Qual é a relação entre o nome do vetor e o endereço do seu primeiro elemento?
+nao entendi o sentido dessa pergunta, se o indice é o primeiro, é obvio que o endereco tambem sera o primeiro e essa é a relacao uai, praticamente
+a mesma resposta da primeira questao.
+
+Qual é a relação entre o primeiro elemento do vetor e o valor acessado a partir do endereço inicial do vetor?
+indice 0 do vetor corresponde ao primeiro elemento de um vetor, assim como qualquer vetor kk
+
+Qual é a relação entre o elemento de índice 2 e o valor obtido ao avançar duas posições a partir do início do vetor?
+indice 2 é a terceira posicao de um vetor, ja o valor 2 de um vetor equivale ao indice 1.
+
+Se uma variável ponteiro inicialmente referencia o primeiro elemento e depois avança uma posição, para qual elemento ela passa a apontar?
+para o elemento daquele indice determinado, ou seja, se era (p + 0), sera (p + 1);
+
+Por que é possível acessar esse novo elemento após o avanço dentro de um vetor, enquanto isso não era apropriado naquele exercício em que existia apenas uma variável isolada?
+pq num vetor, todos os enderecos ja sao definidos
+
+O nome do vetor pode ter seu endereço armazenado alterado durante a execução da mesma maneira que uma variável ponteiro? Explique.
+nao, como foi tratado no exercicio 5 que era de maneira estranha o enunciado mas era isso que voce pedia, para alterar o valor do endereco, oq altera é
+o endereco do valor que esta naquele indice, o endereco do vetor como um todo continua o mesmo.

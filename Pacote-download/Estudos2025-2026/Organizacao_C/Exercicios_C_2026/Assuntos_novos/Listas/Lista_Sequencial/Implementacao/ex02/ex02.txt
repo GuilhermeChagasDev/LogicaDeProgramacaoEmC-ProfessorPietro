@@ -1,0 +1,52 @@
+Utilize o TAD do exercício anterior.
+
+Considere que suas funções de lista_vazia e lista_cheia adotam:
+
+-1 → erro
+ 0 → falso
+ 1 → verdadeiro
+
+No main, teste separadamente:
+
+1. uma lista criada normalmente;
+2. um ponteiro Lista * com valor NULL.
+
+Para cada chamada, trate explicitamente os três possíveis retornos. Não use apenas:
+
+if(lista_vazia(...))
+
+porque queremos praticar justamente a diferença entre:
+
+-1
+0
+1
+
+Responda também em comentário:
+
+1. O que representa qtd dentro da lista?
+qtd representa a quantidade de elementos válidos atualmente armazenados
+na lista.
+
+2. Se o vetor interno tem capacidade 20 e qtd vale 7,
+   quantos elementos válidos existem na lista?
+7 elementos válidos.
+
+3. Lista *li aponta para um elemento da lista ou para a
+   estrutura que representa a lista inteira?
+li aponta para a estrutura Lista inteira, e não para um elemento
+específico.
+
+4. Por que a lista continua sendo chamada de estática mesmo
+   que a própria Lista tenha sido criada com malloc?
+Porque o armazenamento dos elementos é um vetor de tamanho fixo,
+dados_na_lista[MAX]. O malloc cria dinamicamente a estrutura Lista
+inteira, mas sua capacidade continua limitada a MAX elementos e não 
+cresce durante a execução.
+
+5. Por que lista_vazia(li) retornando -1 pode causar um
+   problema se for usada diretamente dentro de um if?
+Porque em C qualquer valor diferente de 0 é interpretado como verdadeiro.
+
+6. Quantos malloc e quantos free são necessários para criar
+   e destruir essa lista nesse modelo?
+apenas um free e apenas um malloc.

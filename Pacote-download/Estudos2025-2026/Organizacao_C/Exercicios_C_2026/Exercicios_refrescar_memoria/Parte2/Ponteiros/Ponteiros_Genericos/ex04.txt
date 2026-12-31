@@ -1,0 +1,36 @@
+Considere:
+
+int numero = 10;
+void *p = &numero;
+
+Explique com suas próprias palavras:
+
+1. O que está armazenado em p?
+o endereco de numero esta armazenao no ponteiro p.
+
+2. Por que p pode receber &numero mesmo sendo void *?
+ele na verdade pode receber qualquer tipo de dado por ser void.
+
+3. Por que não podemos simplesmente usar *p para acessar 10?
+pq como p é void ele nao sabe que dado estaria recebendo, entao precisaria de um cast para tratar o tipo.
+
+4. O que precisamos informar ao compilador antes de acessar o valor?
+fazer o cast para acessar o valor tratando o dado.
+
+5. Se depois criarmos:
+   float valor = 5.5;
+
+   o mesmo p poderia passar a apontar para valor?
+    com certeza, p pode apontar para qualquer dado, desde que seja feito um cast.
+
+6. Depois que p passar a apontar para valor,
+   qual tipo deveria ser utilizado para acessar corretamente esse dado?
+    cast para float, ou seja, o tipo deve ser float.
+
+7. Por que fazer p++ diretamente com void * não funciona de forma
+   portátil/padrão como acontece com int * ou double *?
+   p++ precisa saber o tamanho do tipo apontado para calcular a próxima
+   posição. Em int * ou double *, o compilador conhece esse tamanho. Já
+   void * não especifica o tipo do objeto apontado, portanto não existe
+   um tamanho de elemento definido para determinar quanto o ponteiro
+   deve avançar. 

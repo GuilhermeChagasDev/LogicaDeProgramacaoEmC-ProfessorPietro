@@ -1,0 +1,28 @@
+O que acontece com os valores antigos quando um bloco é aumentado com realloc?
+O realloc preserva o conteúdo existente até o limite do menor tamanho
+entre o bloco antigo e o novo.
+
+Se o bloco aumentar, as posições adicionais necessariamente começam em 0?
+Não.
+
+Se o bloco diminuir, ainda é permitido acessar as posições que ficaram fora do novo tamanho?
+Não.
+
+O que realloc retorna se não conseguir fazer a realocação?
+NULL.
+
+Se realloc falhar, o bloco antigo deixa de existir?
+Se o realloc falhar, o bloco antigo continua existindo e permanece válido.
+
+Por que uma falha de realloc exige mais cuidado do que uma falha do primeiro malloc?
+pq malloc esta apenas alocando memoria, ou seja, reservando um local,
+ja com realloc pode haver uma perca de dados se nao for corretamente
+tratado e implementado.
+
+realloc(NULL, 20 * sizeof(int)) é permitido? O que isso representa?
+Sim, essa sintaxe tem a mesma funcionalidade de Malloc, apenas alocar memoria.
+
+É recomendável usar realloc(p, 0) no lugar de free(p)?
+Não. É a forma clara, apropriada e portátil. realloc com tamanho zero 
+tem particularidades que variaram entre versões do padrão C, então não
+deve ser usado como substituto de free.
